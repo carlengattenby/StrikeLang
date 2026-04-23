@@ -1,0 +1,12 @@
+ROLL char
+ROLL count
+
+SETUP i 0
+SETUP output ""
+
+FRAME i < count
+STACK output char output
+ADDPIN i 1 i
+ENDFRAME
+
+ANNOUNCE output

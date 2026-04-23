@@ -1,0 +1,10 @@
+ROLL text
+FLIPLANE text reversed
+
+CHECK text == reversed
+ANNOUNCE "Strike! Palindrome"
+ENDCHECK
+
+CHECK text != reversed
+ANNOUNCE "Gutter ball"
+ENDCHECK

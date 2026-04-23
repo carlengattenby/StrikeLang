@@ -1,0 +1,10 @@
+ROLL num
+SPARE num 2 rem
+
+CHECK rem == 0
+ANNOUNCE "Even"
+ENDCHECK
+
+CHECK rem != 0
+ANNOUNCE "Odd"
+ENDCHECK

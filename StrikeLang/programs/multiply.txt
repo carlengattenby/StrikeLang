@@ -1,0 +1,4 @@
+ROLL a
+ROLL b
+STRIKE a b result
+ANNOUNCE result
